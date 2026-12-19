@@ -1,0 +1,42 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+keystore.json
+validator_key.json
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+*.out
+*.test
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Local runtime data
+data/
+logs/
+*.log
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Local backups
+backups/
+**/node_modules/
+**/dist/
+**/build/
+**/coverage/
+**/backups/
