@@ -50,19 +50,19 @@ The blockchain contract is the security enforcement layer.
 
 ### Layer 2: Standalone application
 
-The planned user application will let owners connect a wallet, manage agents, fund vaults, configure permissions and inspect activity.
+The React and TypeScript user application is included in `app/`. It provides the AgentShield application interface and wallet interaction code. Full browser-to-chain transaction verification remains outstanding.
 
 Owner transactions must be signed through the owner's wallet. The application must not expose or transfer private keys to a backend.
 
 ### Layer 3: Developer SDK
 
-The independent SDK will let developers connect agents to AgentShield and submit spending requests using an agent-controlled account.
+The independent TypeScript SDK is included in `sdk/typescript/`. It provides reusable developer functionality for AgentShield integrations. Its automated tests and signing-parity checks have passed locally.
 
 An agent must not receive the owner's private key.
 
 ### Layer 4: API and backend
 
-The planned backend will provide application and agent-facing services. It will coordinate requests and retrieve information, while the blockchain contract remains responsible for enforcing spending rules.
+The Go API is included in `api/`. It provides backend services for application and agent interactions. The blockchain contract remains responsible for enforcing spending rules.
 
 ### Canopy Builder Desk
 
@@ -72,11 +72,14 @@ Canopy Builder Desk is a separate development workstation and read-only monitori
 
 Important project locations:
 
+- `api/` contains the Go API and its tests.
+- `app/` contains the React and TypeScript application.
 - `plugin/go/contract/` contains the AgentShield contract implementation and tests.
 - `plugin/go/cmd/agentctl/` contains the local command-line client.
-- `bin/agentctl` is the locally built CLI binary.
+- `sdk/typescript/` contains the independent TypeScript SDK.
 - `docs/` contains project documentation and demonstration material.
-- `examples/` is reserved for sample integrations.
+- `examples/` contains sample integration material.
+- `project/` contains the fourteen-phase build plan and project progress.
 
 ## 6. Local development requirements
 
